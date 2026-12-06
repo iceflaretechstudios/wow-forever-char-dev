@@ -8,16 +8,16 @@
     "averageItemLevel": null
   },
   "stats": {
-    "health": 849,
+    "health": 1234,
     "mana": 699,
-    "strength": 83,
-    "attackPower": 221,
-    "armor": 1049
+    "strength": 88,
+    "attackPower": 237,
+    "armor": 1645
   },
   "weapon": [
     {
-      "name": "Fishing Pole",
-      "dps": 0.99999994
+      "name": "Butcher's Slicer",
+      "dps": 14.999999
     }
   ],
   "professions": [
@@ -47,14 +47,14 @@
       "max": 75
     }
   ],
-  "updated": "2026-12-06T02:14:00.098Z",
+  "updated": "2026-12-06T10:33:17.709Z",
   "money": {
     "gold": 0,
     "silver": 82,
     "copper": 41,
     "totalCopper": 8241,
-    "goldLastSynced": "2026-11-29 04:06:08"
+    "goldLastSynced": "2026-12-06 02:54:02"
   },
-  "moneySyncedAt": "2026-11-29 04:06:08",
-  "snapshotFetchedAt": "2026-12-06T02:14:01.536384+00:00"
+  "moneySyncedAt": "2026-12-06 02:54:02",
+  "snapshotFetchedAt": "2026-12-06T10:33:18.930345+00:00"
 }
